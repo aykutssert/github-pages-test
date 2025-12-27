@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "maps": {
+        "mirage": {
+            "t": [
+                {
+                    "id": "mirage_t_ct_smoke",
+                    "video": "maps/mirage/t/ct_smoke.mp4",
+                    "description": "T spawn side smoke blocking CT"
+                }
+            ]
+        }
+    }
+}
